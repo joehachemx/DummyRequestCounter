@@ -24,6 +24,7 @@ wheels/
 venv/
 env/
 ENV/
+.venv/
 
 # IDE
 .vscode/
@@ -47,5 +48,7 @@ docker-compose.override.yml
 # Logs
 *.log
 logs/
+
+.pytest_cache/
 
 
